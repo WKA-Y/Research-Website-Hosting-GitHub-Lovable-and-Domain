@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Website Hosting: GitHub, Lovable and Your Domain</title>
+<style>
+:root{--bg:#faf9f7;--card:#fff;--text:#1f1d1a;--muted:#6b665f;--line:#e4e0d9;--accent:#c4501b;--ok:#1d7a4d;--warn:#b0701a;--bad:#b3261e;--chip:#f3efe8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16150f;--card:#1f1d17;--text:#efece6;--muted:#a49f95;--line:#34312a;--accent:#f08a54;--ok:#5fd49a;--warn:#e8b155;--bad:#ff8a80;--chip:#2a2720;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#16150f;--card:#1f1d17;--text:#efece6;--muted:#a49f95;--line:#34312a;--accent:#f08a54;--ok:#5fd49a;--warn:#e8b155;--bad:#ff8a80;--chip:#2a2720;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Georgia,"Times New Roman",serif}
+main{max-width:860px;margin:0 auto;padding:24px 16px 60px}
+h1{font-size:1.8rem;line-height:1.2;margin:0 0 6px}
+h3{font-size:1.05rem;margin:0 0 6px}
+p{margin:0 0 12px}
+.sub{color:var(--muted);margin-bottom:16px}
+.sans,table,.chip,.tldr,.tabs{font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.tabs{display:flex;gap:6px;overflow-x:auto;border-bottom:2px solid var(--line);margin-bottom:20px;padding-bottom:0;-webkit-overflow-scrolling:touch}
+.tabs button{flex:0 0 auto;background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:10px 14px;font:inherit;font-size:.92rem;color:var(--muted);cursor:pointer;white-space:nowrap}
+.tabs button:hover{color:var(--text)}
+.tabs button[aria-selected="true"]{color:var(--accent);border-bottom-color:var(--accent);font-weight:600}
+.tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:6px}
+.panel[hidden]{display:none}
+.tldr{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:10px;padding:16px 18px;font-size:.95rem}
+.tldr ul{margin:8px 0 0;padding-left:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:14px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:.95rem}
+.card p{margin:0 0 6px}
+.chip{display:inline-block;background:var(--chip);border-radius:99px;padding:2px 10px;font-size:.75rem;color:var(--muted);margin-bottom:8px}
+.wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;min-width:560px;background:var(--card);font-size:.9rem}
+th,td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}
+th{background:var(--chip)}
+.ok{color:var(--ok);font-weight:600}.warn{color:var(--warn);font-weight:600}.bad{color:var(--bad);font-weight:600}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-family:-apple-system,Arial,sans-serif;font-size:.9rem;margin:14px 0}
+.flow span.b{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+.flow span.a{color:var(--accent);font-weight:700}
+.note{font-size:.88rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<h1>Website Hosting: GitHub, Lovable and Your Domain</h1>
+<p class="sub">How the pieces fit, what they cost, and who can see your code. Researched December 2026.</p>
+
+<div class="tabs" role="tablist" aria-label="Sections">
+<button role="tab" id="t-summary" aria-controls="summary" aria-selected="true">Summary</button>
+<button role="tab" id="t-roles" aria-controls="roles" aria-selected="false" tabindex="-1">Roles &amp; flow</button>
+<button role="tab" id="t-why" aria-controls="why" aria-selected="false" tabindex="-1">Why GitHub?</button>
+<button role="tab" id="t-teams" aria-controls="teams" aria-selected="false" tabindex="-1">Devices &amp; teams</button>
+<button role="tab" id="t-privacy" aria-controls="privacy" aria-selected="false" tabindex="-1">Code visibility</button>
+<button role="tab" id="t-pricing" aria-controls="pricing" aria-selected="false" tabindex="-1">Pricing</button>
+<button role="tab" id="t-pick" aria-controls="pick" aria-selected="false" tabindex="-1">Recommendation</button>
+</div>
+
+<section class="panel" id="summary" role="tabpanel" aria-labelledby="t-summary">
+<div class="tldr">
+<strong>Short answer</strong>
+<ul>
+<li><b>Lovable</b> builds and hosts the site. <b>GitHub</b> stores and backs up the code. <b>The domain</b> is the name people type. Three different jobs.</li>
+<li>GitHub is optional with Lovable, but worth it: backup, version history, teamwork, and freedom to leave Lovable later.</li>
+<li>Lovable + GitHub: the repo is <b>private by default</b>. GitHub-only (free Pages): the repo must be <b>public</b>, so anyone can read your code.</li>
+<li>A custom domain on Lovable needs a <b>paid plan (about $25/month)</b>. GitHub Pages allows a custom domain for free, but only from a public repo on the free plan.</li>
+</ul>
+</div>
+</section>
+
+<section class="panel" id="roles" role="tabpanel" aria-labelledby="t-roles" hidden>
+<div class="grid">
+<div class="card"><span class="chip">Builder</span><h3>Claude</h3><p>Writes the website code (HTML, pages, designs). It does not host a site under your name, so you still need a place to put it.</p></div>
+<div class="card"><span class="chip">Builder + host</span><h3>Lovable</h3><p>AI builder that also publishes your site. Free sites live on a lovable.app address. A custom domain is a paid feature.</p></div>
+<div class="card"><span class="chip">Code storage</span><h3>GitHub</h3><p>Stores your code with full history. It can also host simple static sites (GitHub Pages).</p></div>
+<div class="card"><span class="chip">Your name</span><h3>Domain</h3><p>e.g. yourname.com. Bought yearly from a registrar, separate from hosting. Lovable lets you buy one (via IONOS) or connect one you own.</p></div>
+</div>
+<h3>Recommended flow</h3>
+<div class="flow">
+<span class="b">Lovable account</span><span class="a">→</span>
+<span class="b">Connect GitHub (Lovable creates the repo)</span><span class="a">→</span>
+<span class="b">Build / edit in Lovable or locally</span><span class="a">→</span>
+<span class="b">Publish from Lovable</span><span class="a">→</span>
+<span class="b">Attach your domain</span>
+</div>
+<p>The order is <b>Lovable first, then GitHub</b>, not "GitHub then Lovable". You connect GitHub from inside Lovable by authorizing the Lovable GitHub App. Lovable then creates a new repository and syncs in both directions, so you need both accounts.</p>
+<p>Claude fits alongside: it can write or improve code and content. Changes pushed to the repo's main branch sync back into Lovable.</p>
+</section>
+
+<section class="panel" id="why" role="tabpanel" aria-labelledby="t-why" hidden>
+<div class="wrap"><table>
+<tr><th>Option</th><th>Good</th><th>Limits</th></tr>
+<tr><td><b>Lovable only</b></td><td>Simplest. Build and publish in one place. No GitHub needed.</td><td>Code lives mainly inside Lovable. No independent backup or history you control. Moving away later is harder.</td></tr>
+<tr><td><b>GitHub only</b></td><td>Free. Full control. Works with code from Claude or any tool.</td><td>No AI site builder. You manage files and publishing yourself. Pages is static only, and not allowed for commercial or e-commerce sites.</td></tr>
+<tr><td><b>Lovable + GitHub</b></td><td>Easy building, safe backup, version history, team access, freedom to move hosts later.</td><td>Two accounts. Do not rename, move or delete the repo, or the sync breaks. Only the main branch syncs.</td></tr>
+</table></div>
+</section>
+
+<section class="panel" id="teams" role="tabpanel" aria-labelledby="t-teams" hidden>
+<div class="grid">
+<div class="card"><h3>GitHub</h3><p>Yes to multiple devices and multiple users. The code is in the cloud, and GitHub Free allows unlimited collaborators on unlimited repositories, including private ones (with a smaller feature set).</p></div>
+<div class="card"><h3>Lovable</h3><p>Teams share a workspace with roles. Owners and admins link projects to GitHub. Editors can work with the synced repo. Each project links to exactly one repository.</p></div>
+</div>
+</section>
+
+<section class="panel" id="privacy" role="tabpanel" aria-labelledby="t-privacy" hidden>
+<div class="grid">
+<div class="card"><h3>Lovable + GitHub</h3><p class="ok">Private by default.</p><p>Lovable creates the repository as private. Nobody sees the code unless you change visibility on GitHub. Publishing the site does not publish the repo.</p></div>
+<div class="card"><h3>GitHub only (Pages)</h3><p class="bad">Public on the free plan.</p><p>GitHub Free supports Pages only from public repositories. Private-repo Pages need a paid plan (Pro, Team or Enterprise).</p></div>
+</div>
+<p class="note">Either way, visitors can view a live site's front-end code (HTML, CSS, JavaScript) in their browser. A private repo protects your full source, history and secrets, not what the browser downloads. Never put passwords or API keys in front-end code.</p>
+</section>
+
+<section class="panel" id="pricing" role="tabpanel" aria-labelledby="t-pricing" hidden>
+<div class="wrap"><table>
+<tr><th>Item</th><th>Lovable + GitHub</th><th>GitHub only</th></tr>
+<tr><td>Builder</td><td>Included. Free: 5 credits/day, max 30/month. Pro: 100 monthly credits plus daily credits.</td><td>None. You write code or use Claude.</td></tr>
+<tr><td>Hosting</td><td>Included on a lovable.app address, even on Free.</td><td>Free with GitHub Pages (1 GB site, about 100 GB/month bandwidth).</td></tr>
+<tr><td>Code storage</td><td>GitHub Free: $0.</td><td>GitHub Free: $0.</td></tr>
+<tr><td>Private code</td><td>Lovable Free projects are public-only. Private projects need Pro (~$25/month). The GitHub repo is private by default.</td><td>Free = public repo only for Pages. Private Pages need a paid GitHub plan.</td></tr>
+<tr><td>Custom domain</td><td class="warn">Pro ~$25/month. Business ~$50/month.</td><td class="ok">Allowed on Pages, no extra hosting fee.</td></tr>
+<tr><td>Domain name itself</td><td>Separate yearly fee (can be bought in Lovable).</td><td>Separate yearly fee from any registrar.</td></tr>
+<tr><td>Lovable badge removal</td><td>Paid plans only.</td><td>Not applicable.</td></tr>
+<tr><td><b>Typical monthly total</b></td><td><b>$0</b> (lovable.app address) or <b>~$25</b> (own domain, private)</td><td><b>$0</b> (public code) plus the domain's yearly cost</td></tr>
+</table></div>
+<p class="note">Review sites quote Lovable Pro between $21 and $25, and credits can run out faster than expected, so top-ups may add cost. Confirm numbers at lovable.dev/pricing and github.com/pricing before paying.</p>
+</section>
+
+<section class="panel" id="pick" role="tabpanel" aria-labelledby="t-pick" hidden>
+<div class="grid">
+<div class="card"><h3>Business or client site</h3><p>Lovable Pro + GitHub Free + your own domain. Private code, a professional address, and a backup you own. About $25/month plus the domain.</p></div>
+<div class="card"><h3>Simple personal or portfolio site</h3><p>Code from Claude on GitHub Pages with your domain. Lowest cost, but the repo is public and the site must be static and non-commercial.</p></div>
+<div class="card"><h3>Just testing</h3><p>Lovable Free. Zero cost, but the site stays on a lovable.app address with the badge.</p></div>
+</div>
+<p class="note">Sources: Lovable docs (Git sync, GitHub integration, plans), GitHub Docs (plans, Pages limits), and 2026 pricing reviews from Superblocks, Dotsquares, Softr and All About Cookies.</p>
+</section>
+</main>
+<script>
+(function(){
+var tabs=[].slice.call(document.querySelectorAll('[role="tab"]'));
+function show(id,focus){
+  var found=false;
+  tabs.forEach(function(t){
+    var on=t.getAttribute('aria-controls')===id;
+    if(on)found=true;
+    t.setAttribute('aria-selected',on?'true':'false');
+    t.tabIndex=on?0:-1;
+    document.getElementById(t.getAttribute('aria-controls')).hidden=!on;
+    if(on&&focus)t.focus();
+  });
+  return found;
+}
+function fromHash(){
+  var h=(location.hash||'').replace('#','');
+  if(!show(h))show('summary');
+}
+tabs.forEach(function(t,i){
+  t.addEventListener('click',function(){
+    var id=t.getAttribute('aria-controls');
+    show(id);
+    try{history.replaceState(null,'','#'+id);}catch(e){location.hash=id;}
+  });
+  t.addEventListener('keydown',function(e){
+    var n=null;
+    if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+    if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+    if(n){e.preventDefault();n.click();n.focus();}
+  });
+});
+window.addEventListener('hashchange',fromHash);
+fromHash();
+})();
+</script>
+</body>
+</html>
